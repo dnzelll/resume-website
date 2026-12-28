@@ -24,3 +24,6 @@ details:hover{transform:rotate(-1deg) scale(1.02)}
 summary{cursor:pointer;font-weight:800}
 .chest{border-radius:.75rem}
 @media (prefers-reduced-motion:reduce){.ship,.wave{animation:none}details{transition:none}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem;margin-bottom:1rem}
+.cards p{margin:0;padding:1rem;background:#fff;border:3px dashed var(--sea);border-radius:1rem}
+.cards b{display:block}
