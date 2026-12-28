@@ -1,2 +1,2 @@
 FROM nginx:alpine
-COPY index.html style.css /usr/share/nginx/html/
+COPY index.html style.css ship.png /usr/share/nginx/html/

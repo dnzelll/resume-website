@@ -24,6 +24,24 @@ details:hover{transform:rotate(-1deg) scale(1.02)}
 summary{cursor:pointer;font-weight:800}
 .chest{border-radius:.75rem}
 @media (prefers-reduced-motion:reduce){.ship,.wave{animation:none}details{transition:none}}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem;margin-bottom:1rem}
-.cards p{margin:0;padding:1rem;background:#fff;border:3px dashed var(--sea);border-radius:1rem}
-.cards b{display:block}
+img.ship{width:8rem;height:auto}
+footer{text-align:center;color:#fff;padding:1rem}
+
+/* Parchment map look */
+section{
+  background-color:#f7e6bd;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%237a4526' stroke-opacity='.18'%3E%3Ccircle cx='50' cy='50' r='34'/%3E%3Ccircle cx='50' cy='50' r='27'/%3E%3Cpath d='M50 4l7 39 39 7-39 7-7 39-7-39-39-7 39-7z'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='220' fill='none' stroke='%237a4526' stroke-opacity='.12' stroke-width='2'%3E%3Cpath d='M0 40Q80 0 160 60T320 40'/%3E%3Cpath d='M0 170Q90 120 170 180T320 170' stroke-dasharray='6 8'/%3E%3Cpath d='M235 100l12 12m0-12l-12 12'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at center,transparent 55%,rgba(150,100,40,.25));
+  background-repeat:no-repeat,repeat,no-repeat;
+  background-position:right 1rem top 1rem,0 0,center;
+  background-size:8rem,320px 220px,100% 100%;
+}
+
+/* Off duty journal page */
+.journal{font-family:Kalam,cursive;font-size:1.2rem;line-height:2rem;transform:rotate(-.8deg);border-width:1px;border-radius:4px;padding:1rem 2rem 1.5rem 3rem;
+background:linear-gradient(90deg,transparent 2rem,rgba(200,60,60,.35) 2rem,rgba(200,60,60,.35) calc(2rem + 2px),transparent calc(2rem + 2px)),repeating-linear-gradient(transparent 0 1.95rem,rgba(60,100,140,.18) 1.95rem 2rem),#fbf0d0}
+.journal p{margin:0 0 2rem}
+.journal .chest{background:none;padding:0}
+.journal summary{color:#a8232f}
